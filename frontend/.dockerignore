@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+build
+dist
+.next
+.env.local
+.env.*.local
+.git
+.gitignore
+README.md
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+.DS_Store

@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "backend"
+version = "0.1.0"
+description = ""
+authors = ["Du"]
+readme = "README.md"
+packages = [{include = "crawler"}]
+
+[tool.poetry.dependencies]
+python = ">=3.12"
+selenium = ">=4.38.0,<5.0.0"
+webdriver-manager = ">=4.0.2,<5.0.0"
+python-dotenv = ">=1.2.1,<2.0.0"
+fastapi = ">=0.104.0,<1.0.0"
+uvicorn = ">=0.24.0,<1.0.0"
+pydantic = ">=2.0.0,<3.0.0"
+langchain = ">=0.1.0,<0.2.0"
+langchain-openai = ">=0.0.5,<0.1.0"
+langchain-community = ">=0.0.10,<0.1.0"
+langchain-qdrant = ">=0.1.0,<0.2.0"
+qdrant-client = ">=1.8.0,<2.0.0"
+sentence-transformers = ">=2.2.0,<3.0.0"
+huggingface-hub = ">=0.17.0,<1.0.0"
+cohere = ">=4.0.0,<5.0.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+crawl = "crawler.main:main"
+dev = "app.main:main"
